@@ -22,7 +22,7 @@ The URLs depend on a successful GitHub Pages deployment. Do not submit them to T
 
 ## Before publication or TikTok review
 1. Confirm that the operator identity and public contact details are accurate and intentionally published.
-2. Implement and verify the OAuth architecture, backend provider, data locations, token storage/security controls, logs, retention, deletion process, and any subprocessors. Update the Privacy Policy to match actual behavior.
+2. Supabase has been selected as the intended backend/database provider. Deploy and configure it, then verify the OAuth architecture, data region, token storage/security controls, logs, retention, deletion process, and any additional subprocessors. Update the Privacy Policy to match actual behavior.
 3. Review the Terms and Privacy Policy for applicable law and the actual release. These drafts are not legal advice.
 4. Verify all links and page accessibility after deployment.
 5. Confirm the final URLs, verify URL ownership in TikTok Developer Portal, and meet the current app-review requirements.
