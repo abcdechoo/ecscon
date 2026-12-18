@@ -15,7 +15,7 @@ After reviewing and merging the website changes, enable GitHub Pages in reposito
 - Branch: `main`
 - Folder: `/(root)`
 
-After the repository is renamed to `ECScon` (or the lowercase slug `ecscon), the expected URLs are:
+After the repository is renamed to `ECScon` (or the lowercase slug `ecscon`), the expected URLs are:
 - `https://abcdechoo.github.io/ecscon/`
 - `https://abcdechoo.github.io/ecscon/privacy.html`
 - `https://abcdechoo.github.io/ecscon/terms.html`
