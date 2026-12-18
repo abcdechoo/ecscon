@@ -1,43 +1,47 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy · ECScon</title><link rel="stylesheet" href="assets/style.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#000000"><title>Privacy Policy · ECScon</title><link rel="stylesheet" href="assets/style.css"></head>
 <body>
-<header class="site-header"><a class="brand" href="./">ECScon</a><nav aria-label="Main navigation"><a href="./">Home</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
+<header class="site-header"><a class="brand" href="./"><span class="brand-mark">EC</span><span>ECScon</span></a><nav aria-label="Main navigation"><a href="./">Home</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
 <main class="document">
-<p class="eyebrow">ECScon</p><h1>Privacy Policy</h1>
-<p class="updated">Draft for review · Last updated: December 18, 2026</p>
-<div class="notice warning"><strong>Publication status:</strong> This is a review draft, not a final policy. Before platform review or public account connections, confirm the OAuth implementation, backend provider and hosting location, storage and security controls, retention, deletion process, and any service providers. This page must describe the systems that are actually implemented.</div>
-<h2>1. Who operates ECScon</h2>
-<p>ECScon is an Obsidian plugin developed by an individual developer using the ECSoficient name as a developer brand. It is not currently represented as a corporation or DTI-registered business.</p>
-<p>Privacy contact: <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
+<p class="eyebrow">ECScon · Privacy</p><h1>Privacy Policy</h1>
+<p class="updated">Development draft · Last reviewed: December 18, 2026</p>
+<div class="notice warning"><strong>Draft status:</strong> This page describes the current development state and intended future account-connection design. It is not a final production privacy notice. Before public account connections or production review, the developer must verify the deployed services, actual data flows, security controls, hosting locations, retention, deletion, and service providers, then update this policy to match.</div>
+<h2>1. Who develops ECScon</h2>
+<p>ECScon is an Obsidian plugin developed by an individual developer using <strong>ECSoficient</strong> as a developer brand. ECSoficient is not represented here as a registered corporation or DTI-registered business.</p>
+<p>Privacy and data-request contact: <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
 <h2>2. Current development status</h2>
-<p>ECScon is under development. At the date of this draft, the plugin's account interface and local analytics data structures have been developed, but the TikTok OAuth connection and live TikTok API integration have not been released. The plugin does not currently connect to TikTok through the planned integration.</p>
-<p>This policy describes the intended handling for a future account-connection feature. It must be revised if the implementation differs.</p>
-<h2>3. Information the planned integration may process</h2>
-<p>If and when a user chooses to connect a supported social account, the integration is intended to process only information permitted by the platform and the permissions the user grants. For the initial TikTok integration, this is expected to include:</p>
-<ul><li>Basic profile information returned by TikTok, such as the user's platform identifier and profile details.</li><li>Public video information returned through the approved video-list permission.</li><li>Authorization information needed to maintain or revoke the connection, such as access and refresh tokens.</li><li>Technical information needed to protect and operate the connection service, such as request timestamps and error records.</li></ul>
-<p>The exact fields depend on the platform API response and approved scopes. ECScon does not intend to request a user's TikTok password.</p>
-<h2>4. How information is intended to be used</h2>
-<p>Information obtained through an authorized integration is intended to support account connection, display of the user's own profile and content, and features the user requests within ECScon. Technical records may be used to diagnose errors, maintain service security, and prevent misuse.</p>
-<h2>5. Storage and service providers</h2>
-<p>The planned architecture uses the Obsidian plugin as a desktop client and a separate server-side service for OAuth token exchange and platform API requests. Supabase is the selected intended backend/database provider; it is not yet processing TikTok account data for ECScon. Supabase has been selected as the intended backend and database provider, but the production project has not yet been deployed or configured. The final hosting region, database access controls, token-encryption design, backup arrangements, retention periods, and any additional service providers remain to be confirmed. This policy will be updated to describe the actual configuration before the integration is released or submitted for production review.</p>
-<p>Do not assume that credentials are encrypted, retained for a particular period, or deleted automatically until those controls have been implemented and verified.</p>
-<h2>6. Sharing</h2>
-<p>Information may be processed by the social platform the user chooses to connect and, once selected and disclosed, service providers that operate the connection service or its infrastructure. The developer does not intend to sell personal information or use connected-account information for targeted advertising. Any additional sharing must be disclosed before it occurs.</p>
-<h2>7. User choices, disconnection, and deletion requests</h2>
-<p>Users should connect an account only after reviewing the permissions requested by the relevant platform. The planned plugin will provide a way to disconnect an account. The final implementation must explain what disconnection does to locally stored information and any tokens or records held by the connection service.</p>
-<p>For privacy questions or a request concerning information held by ECScon, contact <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>. The production policy must be updated before launch to explain the identity-verification steps, deletion workflow, applicable timelines, and any information that must be retained.</p>
-<h2>8. Security</h2>
-<p>Reasonable technical and organizational safeguards are planned for the account-connection service. The specific controls will be described here once implemented and verified. No method of electronic storage or transmission can be represented as completely secure.</p>
-<h2>9. Children's privacy</h2>
-<p>ECScon is a general productivity tool and is not designed to knowingly collect personal information from children. If you believe a child has provided information through the service, contact the developer.</p>
-<h2>10. International processing</h2>
-<p>If a future service provider processes information in another country, the applicable locations and safeguards should be described here before launch.</p>
-<h2>11. Changes to this policy</h2>
-<p>This policy may be updated as features and integrations change. The updated date above will be revised when changes are published. Material changes should be communicated through an appropriate project channel.</p>
-<h2>12. Contact</h2>
-<p>For privacy questions or requests, email <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
-<p class="notice">This document is a working draft, not legal advice. Have the final policy reviewed for applicable privacy laws and the actual implementation before publication.</p>
+<p>ECScon is under development. The current plugin includes a Dashboard, a connection to the user's Obsidian content-planning workspace, an Accounts interface, and local analytics data structures. The TikTok OAuth connection, live TikTok API retrieval, and remote storage of TikTok credentials have not yet been implemented and released. The current Accounts interface does not itself authorize or connect a TikTok account.</p>
+<h2>3. Information handled by the current plugin</h2>
+<p>The content-planning workflow is designed to work with notes and files in the user's own Obsidian vault. Under the intended architecture, those planning notes and dashboard data remain in the vault and are not sent to ECScon's planned account-connection backend as part of TikTok authorization.</p>
+<p>Obsidian, its plugins, and any vault synchronization or backup services separately chosen by the user may have their own data practices. Users should review the settings and policies of services they independently use with their vault.</p>
+<h2>4. Information a future social-account integration may process</h2>
+<p>If a user chooses to connect a supported account after the relevant integration is implemented and made available, ECScon may process information returned by the platform and permitted by the scopes the user authorizes. For the planned initial TikTok integration, this may include:</p>
+<ul><li>Platform account identifiers and basic profile information returned by TikTok.</li><li>Video or other content metadata returned by the approved API permissions.</li><li>Authorization credentials, including access and refresh tokens, needed to maintain or revoke the connection.</li><li>Limited operational records, such as request timestamps and error details, needed to operate and troubleshoot the connection service.</li></ul>
+<p>The precise fields and purposes will depend on the approved scopes and actual API responses. ECScon does not ask users to give the plugin their TikTok password; authorization is intended to occur through TikTok's official authorization experience.</p>
+<h2>5. Planned storage and architecture</h2>
+<p>The intended design separates the local Obsidian workspace from the remote account-connection service:</p>
+<ul><li><strong>Local in Obsidian:</strong> content-planning notes and dashboard workspace data are intended to remain in the user's vault.</li><li><strong>Remote account service:</strong> connected-account records and the credentials needed for the social-account connection are intended to be handled by a server-side service.</li><li><strong>Intended provider:</strong> Supabase has been selected as the planned backend and database provider. The production Supabase project has not yet been deployed or configured for ECScon and is not currently processing TikTok account data for this integration.</li></ul>
+<p>The design calls for access and refresh tokens to be encrypted before persistent storage. That encryption, key management, deployed access controls, hosting region, backups, retention periods, and operational logging have not yet been implemented and verified. This draft therefore does not claim that tokens are currently encrypted or that any specific retention or deletion behavior is active.</p>
+<h2>6. How future integration data would be used</h2>
+<p>Data returned by a connected platform is intended to support the account connection and the features the user chooses to use in ECScon, such as viewing their own profile and available content information. Operational records may be used to diagnose failures, maintain service security, and investigate misuse. The final purposes must be checked against the implemented features and requested permissions.</p>
+<h2>7. Sharing and service providers</h2>
+<p>When a user authorizes an integration, the relevant social platform processes the authorization and API requests under its own terms and privacy practices. The planned connection service may also rely on infrastructure or service providers. Supabase is the intended backend provider, but the deployed project configuration and any additional subprocessors have not yet been confirmed. This section must be updated with the actual providers and relevant processing details before production use.</p>
+<p>The developer does not intend to sell connected-account information or use it for targeted advertising. Any additional disclosure or use must be described accurately before it occurs.</p>
+<h2>8. User choices, disconnection, and deletion</h2>
+<p>The Accounts interface currently displays account-management controls, but a working TikTok authorization and disconnection flow has not yet been released. The intended integration will provide a way to disconnect an account and request deletion of associated server-side connection data. The exact effects, verification steps, exceptions, and processing timelines must be documented after the workflows are implemented and tested.</p>
+<p>For privacy questions or to submit a data request during development, contact <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>. Contacting the developer does not mean an automated deletion workflow is already available.</p>
+<h2>9. Security</h2>
+<p>Security measures are being designed for the future account-connection service, including server-side handling of OAuth credentials and encryption of stored tokens. These controls must be implemented and tested before the service handles real user credentials. No electronic storage or transmission method can be described as completely secure.</p>
+<h2>10. Children's privacy</h2>
+<p>ECScon is a general productivity tool and is not designed to knowingly collect personal information from children. If you believe a child has provided information through an ECScon integration, contact the developer using the address above.</p>
+<h2>11. International processing</h2>
+<p>The processing locations for the planned backend and any additional providers have not yet been confirmed. The final policy must identify relevant locations and explain applicable safeguards before the integration is released for public use.</p>
+<h2>12. Changes to this policy</h2>
+<p>This policy will be revised as the product and its data practices change. The review date will be updated when a revision is published. Material changes should be communicated through an appropriate project channel.</p>
+<h2>13. Contact</h2>
+<p>For privacy questions and data requests, email <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
+<p class="notice">This is a development draft, not legal advice or a final production privacy notice. It must be reviewed against the implemented product and applicable law before production use.</p>
 </main>
 <footer><span>© 2026 ECScon · ECSoficient developer brand</span><span><a href="./">Home</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></span></footer>
 </body></html>
