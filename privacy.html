@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy · Social Media HQ</title><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="./">Social Media HQ</a><nav aria-label="Main navigation"><a href="./">Home</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
+<main class="document">
+<p class="eyebrow">Social Media HQ</p><h1>Privacy Policy</h1>
+<p class="updated">Draft for review · Last updated: December 18, 2026</p>
+<div class="notice warning"><strong>Publication checklist:</strong> This is a preliminary policy draft. Before submitting it for platform review or making account connections available to the public, the developer must replace the operator placeholder and confirm the final OAuth, backend hosting, storage, retention, deletion, and security practices. Do not publish this draft as a final description of systems that are not yet implemented.</div>
+<h2>1. Who operates Social Media HQ</h2>
+<p>Social Media HQ is an Obsidian plugin developed by an individual developer using the ECSoficient name as a developer brand. It is not currently represented as a corporation or DTI-registered business.</p>
+<p>Privacy contact: <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
+<p>Operator's legal name and contact details: <strong>[Developer: insert your full legal name and a suitable contact address before publication.]</strong></p>
+<h2>2. Current development status</h2>
+<p>Social Media HQ is under development. At the date of this draft, the plugin's account interface and local analytics data structures have been developed, but the TikTok OAuth connection and live TikTok API integration have not been released. The plugin does not currently connect to TikTok through the planned integration.</p>
+<p>This policy describes the intended handling for a future account-connection feature. It must be revised if the implementation differs.</p>
+<h2>3. Information the planned integration may process</h2>
+<p>If and when a user chooses to connect a supported social account, the integration is intended to process only information permitted by the platform and the permissions the user grants. For the initial TikTok integration, this is expected to include:</p>
+<ul><li>Basic profile information returned by TikTok, such as the user's platform identifier and profile details.</li><li>Public video information returned through the approved video-list permission.</li><li>Authorization information needed to maintain or revoke the connection, such as access and refresh tokens.</li><li>Technical information needed to protect and operate the connection service, such as request timestamps and error records.</li></ul>
+<p>The exact fields depend on the platform API response and approved scopes. Social Media HQ does not intend to request a user's TikTok password.</p>
+<h2>4. How information is intended to be used</h2>
+<p>Information obtained through an authorized integration is intended to support account connection, display of the user's own profile and content, and features the user requests within Social Media HQ. Technical records may be used to diagnose errors, maintain service security, and prevent misuse.</p>
+<h2>5. Storage and service providers</h2>
+<p>The planned architecture uses the Obsidian plugin as a desktop client and a separate service for OAuth token exchange and platform API requests. The production service provider, hosting location, database, encryption implementation, backup arrangements, and retention periods have not yet been finalized in this draft. These details must be completed and accurately disclosed before the integration is released or submitted for production review.</p>
+<p>Do not assume that credentials are encrypted, retained for a particular period, or deleted automatically until those controls have been implemented and verified.</p>
+<h2>6. Sharing</h2>
+<p>Information may be processed by the social platform the user chooses to connect and, once selected and disclosed, service providers that operate the connection service or its infrastructure. The developer does not intend to sell personal information or use connected-account information for targeted advertising. Any additional sharing must be disclosed before it occurs.</p>
+<h2>7. User choices and account disconnection</h2>
+<p>Users should connect an account only after reviewing the permissions requested by the relevant platform. The planned plugin will provide a way to disconnect an account. The final implementation must explain what disconnection does to locally stored information and any tokens or records held by the connection service, and provide a contact route for deletion requests.</p>
+<h2>8. Security</h2>
+<p>Reasonable technical and organizational safeguards are planned for the account-connection service. The specific controls will be described here once implemented and verified. No method of electronic storage or transmission can be represented as completely secure.</p>
+<h2>9. Children's privacy</h2>
+<p>Social Media HQ is a general productivity tool and is not designed to knowingly collect personal information from children. If you believe a child has provided information through the service, contact the developer.</p>
+<h2>10. International processing</h2>
+<p>If a future service provider processes information in another country, the applicable locations and safeguards should be described here before launch.</p>
+<h2>11. Changes to this policy</h2>
+<p>This policy may be updated as features and integrations change. The updated date above will be revised when changes are published. Material changes should be communicated through an appropriate project channel.</p>
+<h2>12. Contact</h2>
+<p>For privacy questions or requests, email <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
+<p class="notice">This document is a working draft, not legal advice. Have the final policy reviewed for applicable privacy laws and the actual implementation before publication.</p>
+</main>
+<footer><span>© 2026 Social Media HQ · ECSoficient developer brand</span><span><a href="./">Home</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></span></footer>
+</body></html>
