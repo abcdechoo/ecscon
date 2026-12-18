@@ -10,8 +10,6 @@
 <h2>1. Who operates ECScon</h2>
 <p>ECScon is an Obsidian plugin developed by an individual developer using the ECSoficient name as a developer brand. It is not currently represented as a corporation or DTI-registered business.</p>
 <p>Privacy contact: <a href="mailto:abcdecho09@gmail.com">abcdecho09@gmail.com</a>.</p>
-<p><strong>Developer: Jericho Soriano</strong></p>
-<p><strong>Email: abcdecho09@gmail.com</strong></p>
 <h2>2. Current development status</h2>
 <p>ECScon is under development. At the date of this draft, the plugin's account interface and local analytics data structures have been developed, but the TikTok OAuth connection and live TikTok API integration have not been released. The plugin does not currently connect to TikTok through the planned integration.</p>
 <p>This policy describes the intended handling for a future account-connection feature. It must be revised if the implementation differs.</p>
@@ -22,7 +20,7 @@
 <h2>4. How information is intended to be used</h2>
 <p>Information obtained through an authorized integration is intended to support account connection, display of the user's own profile and content, and features the user requests within ECScon. Technical records may be used to diagnose errors, maintain service security, and prevent misuse.</p>
 <h2>5. Storage and service providers</h2>
-<p>The planned architecture uses the Obsidian plugin as a desktop client and a separate service for OAuth token exchange and platform API requests. The production service provider, hosting location, database, encryption implementation, backup arrangements, and retention periods have not yet been finalized in this draft. These details must be completed and accurately disclosed before the integration is released or submitted for production review.</p>
+<p>The planned architecture uses the Obsidian plugin as a desktop client and a separate server-side service for OAuth token exchange and platform API requests. Supabase is the selected intended backend/database provider; it is not yet processing TikTok account data for ECScon. Supabase has been selected as the intended backend and database provider, but the production project has not yet been deployed or configured. The final hosting region, database access controls, token-encryption design, backup arrangements, retention periods, and any additional service providers remain to be confirmed. This policy will be updated to describe the actual configuration before the integration is released or submitted for production review.</p>
 <p>Do not assume that credentials are encrypted, retained for a particular period, or deleted automatically until those controls have been implemented and verified.</p>
 <h2>6. Sharing</h2>
 <p>Information may be processed by the social platform the user chooses to connect and, once selected and disclosed, service providers that operate the connection service or its infrastructure. The developer does not intend to sell personal information or use connected-account information for targeted advertising. Any additional sharing must be disclosed before it occurs.</p>
